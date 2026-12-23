@@ -1,0 +1,1075 @@
+body.bird.inRoom {
+  background: radial-gradient(90% 75% at 35% 0, #23265142, transparent), var(--r-bg);
+}
+#w4.r-bird .rWrap {
+  max-width: 1392px;
+}
+.bWork {
+  display: grid;
+  gap: clamp(14px, 1.45vw, 23px);
+  grid-template-columns: minmax(0, 2.04fr) minmax(316px, 1fr);
+  align-items: start;
+}
+.bWork > * {
+  min-width: 0;
+}
+.bScreen {
+  border-radius: 23px;
+  overflow: hidden;
+  border: 1px solid #bfcaff2b;
+  background: #171e3c;
+  box-shadow: 0 24px 42px #0002;
+}
+.bScreen canvas {
+  width: 100%;
+  display: block;
+  aspect-ratio: 1100/646;
+  outline-offset: -4px;
+}
+.painting #bSky {
+  touch-action: none;
+  cursor: crosshair;
+}
+.bToolsRow,
+.bCount,
+.bReport,
+.bActions,
+.bExtras,
+.bTarget,
+.bCode,
+.bBlock,
+.bBlock span,
+.bBlock small,
+.bReward,
+.bOption,
+.bPaste,
+.bLoopOptions,
+.bLoopButtons,
+.bGenerating,
+.bFilmButtons {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+.bToolsRow {
+  padding: 10px 14px;
+  gap: 9px;
+}
+.bToolsRow > span {
+  flex: 1;
+}
+.bToolsRow .rBtn,
+.bActions .rBtn,
+.bSketch .rBtn {
+  background: #ffffff08;
+  border-color: #ffffff1f;
+}
+.bToolsRow .rBtn.rMain {
+  min-width: 120px;
+}
+.bToolsRow .rBtn.rMain .ic {
+  fill: currentColor;
+}
+.bDeck {
+  background: linear-gradient(150deg, #272d50, #191f3b);
+}
+.bCompose,
+.bToolStack,
+.bUnlocked,
+.bLegend,
+.bShare {
+  display: grid;
+  gap: clamp(13px, 1.25vw, 18px);
+  grid-template-columns: minmax(0, 1fr);
+}
+.bCompose .rDesc {
+  margin: 0;
+  font-size: 15px;
+  color: #d2d8fb;
+}
+.bCount {
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+  color: var(--r-accent);
+  font-weight: 600;
+}
+.bCode {
+  flex-wrap: wrap;
+  background: #101631bf;
+  border: 1px solid #c2d1ff1a;
+  box-shadow: inset 0 2px 7px #080c2621;
+  padding: 14px 12px;
+  gap: 6px;
+  border-radius: 15px;
+  min-height: 88px;
+}
+.bBlock {
+  flex: none;
+  border-radius: 11px;
+  padding: 11px;
+  background: #273e59;
+  border: 1px solid #88e9db70;
+  color: #bcfff4;
+  min-height: 44px;
+}
+.bBlock.loop {
+  background: #50374a;
+  border-color: #efba77a1;
+  color: #ffe19f;
+  padding: 7px 10px;
+  gap: 9px;
+}
+.bBlock.loop small {
+  color: #ffe7b6;
+  gap: 4px;
+  font-size: 14px;
+  background: #301e30;
+  padding: 6px 9px;
+  border-radius: 8px;
+}
+.bBlock.loop span {
+  gap: 5px;
+}
+.bGhost,
+.bCompose > small {
+  color: var(--r-muted);
+  font-size: 14px;
+}
+.bArrows {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+.bArrows .bStep {
+  flex-direction: column;
+  gap: 5px;
+  padding: 12px 6px;
+  font-size: 15px;
+  font-weight: 680;
+  color: #eef1ff;
+  background: linear-gradient(#434f78, #354165);
+  border: 1px solid #a8bbeb3b;
+  box-shadow:
+    0 4px 0 #11182d,
+    0 6px 12px #060b1c24;
+  min-height: 81px;
+  border-radius: 15px;
+}
+.bArrows .bStep svg {
+  width: 28px;
+  height: 28px;
+}
+.bArrows .bStep:active:not(:disabled) {
+  transform: translateY(3px);
+  box-shadow: none;
+}
+.bActions > .rBtn:not(.rIcon) {
+  flex: auto;
+}
+.bActions [data-do='brepeat']:not(:disabled) {
+  color: #ffe09d;
+  background: #ffb44d16;
+  border: 1px solid #fdb2684f;
+}
+.bExtras {
+  justify-content: space-between;
+  margin-top: -7px;
+}
+.bExtras .rBtn.rLink {
+  font-size: 14px;
+  color: #bbc8ef;
+}
+.bTarget {
+  border-top: 1px solid #ffffff18;
+  padding-top: 18px;
+  color: #fce2ac;
+  font-size: 14px;
+}
+.bTarget b {
+  margin-left: auto;
+  white-space: nowrap;
+}
+.bTarget i,
+.bReward i,
+.bOption span i {
+  font-style: normal;
+  letter-spacing: 1px;
+  color: #8186a8;
+}
+.bTarget i.lit,
+.bReward i.lit {
+  color: #ffcd63;
+}
+.bReward {
+  color: #ffe4b2;
+  font-size: 15px;
+  flex-wrap: wrap;
+}
+.bReward span {
+  font-size: 20px;
+}
+.bUnlocked {
+  gap: 10px;
+}
+.bTape {
+  display: grid;
+  grid-template-columns: repeat(9, minmax(0, 1fr));
+  gap: 6px;
+  margin: 14px 0 7px;
+}
+.bTape button {
+  padding: 7px 2px;
+  min-width: 0;
+  background: #222747;
+  gap: 7px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #b9bcfc24;
+  border-radius: 11px;
+  height: 47px;
+  color: #e2e6fc;
+}
+.bTape i {
+  font-size: 13px;
+  font-style: normal;
+  color: #bac0e0;
+}
+.bTape button:disabled {
+  background: transparent;
+  border-style: dashed;
+  opacity: 0.62;
+}
+.bTape button.here {
+  border-color: var(--r-accent);
+  background: #154344;
+}
+.bTape button.oops {
+  background: #6e303b;
+  border-color: #ff958f;
+}
+.bReport {
+  justify-content: space-between;
+  font-size: 14px;
+  color: var(--r-muted);
+  min-height: 36px;
+}
+#bRead {
+  line-height: 1.5;
+}
+.bReport .rBtn {
+  flex: none;
+}
+.bNote {
+  margin-top: 12px;
+}
+.bSketch {
+  margin-top: 16px;
+}
+.painting .cChoice {
+  flex: auto;
+}
+.bCompose > .rMeta {
+  margin: 0;
+}
+.bPanel {
+  --r-accent: #4345ac;
+  --r-line: #21175426;
+  --r-paper: white;
+  --r-pale: #dfe7ff;
+  --r-text: #22264a;
+  --r-muted: #535872;
+}
+.bPanel summary {
+  cursor: pointer;
+  color: var(--r-accent);
+  font-weight: 650;
+  padding-block: 9px;
+  white-space: normal;
+}
+.bPanel .bArrows .bStep {
+  box-shadow: none;
+  color: #fcfdff;
+}
+.bLevels {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 9px;
+  margin-bottom: 16px;
+}
+.bOption {
+  gap: 7px;
+  justify-content: flex-start;
+  border-radius: 13px;
+  background: #f0effb;
+  min-height: 64px;
+  text-align: left;
+  padding: 10px 12px;
+  color: #20204c;
+  flex-wrap: wrap;
+  border: 1px solid var(--r-line);
+}
+.bOption > i {
+  color: var(--r-accent);
+  font-size: 13px;
+  font-style: normal;
+  font-weight: 730;
+}
+.bOption b {
+  font-size: 15px;
+}
+.bOption span {
+  margin-left: auto;
+}
+.bOption span i {
+  color: #a9adc9;
+  font-size: 13px;
+}
+.bOption span i.lit {
+  color: #ac6500;
+}
+.bPaste {
+  align-items: flex-end;
+}
+.bPaste label {
+  min-width: 0;
+  flex: auto;
+  display: grid;
+  gap: 7px;
+}
+.bPaste .rBtn {
+  white-space: nowrap;
+}
+.bFail {
+  color: #a13a26;
+  font-size: 14px;
+  line-height: 1.55;
+  margin-top: 10px;
+}
+.bFail:empty {
+  display: none;
+}
+.bFine {
+  display: grid;
+  grid-template-columns: repeat(9, minmax(0, 1fr));
+  gap: 5px;
+}
+.bFine button {
+  display: grid;
+  place-items: center;
+  min-width: 0;
+  width: 100%;
+  padding: 0;
+  border-radius: 7px;
+  min-height: 41px;
+  color: #414273;
+  background: #eeeffc;
+  border: 1px solid #22226d15;
+}
+.bFine button.tg-star {
+  background: #ffe08e;
+  color: #9c5700;
+}
+.bFine button.tg-shield {
+  background: #baebe0;
+  color: #065347;
+}
+.bFine button.tg-storm {
+  background: #383560;
+  color: white;
+}
+.bBigText {
+  background: #1e2545;
+  color: #fff2cd;
+  font-size: clamp(17px, 4.5vw, 24px);
+  letter-spacing: 0.055em;
+  font-weight: 660;
+  text-align: center;
+  padding: 15px 9px;
+  border-radius: 14px;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.bLoopOptions label {
+  display: grid;
+  gap: 6px;
+  font-size: 14px;
+  flex: auto;
+}
+.bLoopButtons .rBtn {
+  font-size: 21px;
+}
+.bLegend {
+  gap: 0;
+}
+.bLegend div {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 15px;
+  padding: 10px 0;
+  border-bottom: 1px solid #21234112;
+  font-size: 14px;
+}
+.bLegend b {
+  color: #454994;
+}
+.bShare {
+  text-align: center;
+}
+.bShare svg {
+  display: block;
+  width: min(206px, 57vw);
+  height: auto;
+  margin: auto;
+}
+.bShare strong {
+  font: 700 clamp(14px, 4.7vw, 23px)/1.35 monospace;
+  color: #2b3461;
+  user-select: all;
+  -webkit-user-select: all;
+}
+.bShow {
+  border-radius: 17px;
+  overflow: hidden;
+  background: #080c23;
+  position: relative;
+  aspect-ratio: 16/9;
+  max-height: 51svh;
+  margin: auto;
+}
+.bShow canvas {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  object-fit: cover;
+}
+.bFilmButtons,
+.bGenerating {
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin: 17px 0;
+}
+.bGenerating progress {
+  accent-color: var(--r-accent);
+  flex: auto;
+  min-width: 80px;
+}
+.bImport {
+  padding: 6px 15px;
+  background: #f1f3fb;
+  color: #27273e;
+  border-radius: 14px;
+}
+.bImport p {
+  line-height: 1.6;
+  font-size: 14px;
+  margin: 0 0 12px;
+}
+.bImport .rBtn {
+  margin-bottom: 9px;
+}
+
+@media (min-width: 1500px) {
+  .bDeck {
+    padding: 26px;
+  }
+  .bCompose {
+    gap: 20px;
+  }
+}
+@media (max-width: 1150px) {
+  .bWork {
+    grid-template-columns: minmax(0, 1.78fr) minmax(290px, 1fr);
+  }
+  .bDeck {
+    padding: 15px;
+  }
+  .bCompose {
+    gap: 13px;
+  }
+  .bCode {
+    padding: 11px;
+    min-height: 68px;
+  }
+  .bBlock {
+    padding: 9px;
+  }
+  .bArrows .bStep {
+    min-height: 70px;
+    padding: 9px 5px;
+  }
+  .bArrows .bStep svg {
+    width: 24px;
+    height: 24px;
+  }
+  .bCompose .rDesc {
+    font-size: 14px;
+  }
+  .bTape button {
+    height: 44px;
+    gap: 4px;
+  }
+  .bTape button svg {
+    width: 20px;
+  }
+  .bToolsRow .rBtn.rMain {
+    min-width: 95px;
+  }
+  .bToolsRow {
+    padding: 9px 12px;
+  }
+  .bReport .rBtn {
+    font-size: 13px;
+  }
+}
+@media (max-width: 950px) {
+  .bWork {
+    grid-template-columns: minmax(0, 1.66fr) minmax(275px, 1fr);
+  }
+  .bActions,
+  .bToolsRow,
+  .bArrows,
+  .bCompose {
+    gap: 8px;
+  }
+  .bCount {
+    font-size: 12px;
+  }
+  .bCount svg {
+    display: none;
+  }
+  .bTape {
+    gap: 4px;
+  }
+  .bTape button {
+    height: 41px;
+    font-size: 11px;
+    gap: 2px;
+  }
+  .bTape button i {
+    font-size: 11px;
+  }
+  .bTape button svg {
+    width: 17px;
+  }
+  .bToolsRow .rBtn {
+    font-size: 13px;
+    padding-inline: 9px;
+  }
+  .bToolsRow .rBtn.rMain {
+    min-width: 78px;
+  }
+  .bToolsRow .cChoice {
+    padding-inline: 6px;
+  }
+  .bTarget {
+    font-size: 13px;
+    padding-top: 11px;
+  }
+  .bBlock {
+    padding: 7px;
+    min-height: 38px;
+  }
+  .bBlock.loop {
+    padding: 6px;
+  }
+  .bBlock span svg {
+    width: 20px;
+  }
+}
+@media (max-width: 899px) and (orientation: portrait), (max-width: 719px) {
+  .bWork {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .bScreen {
+    border-radius: 17px;
+  }
+  .bCompose {
+    gap: 13px;
+  }
+  .bCode {
+    min-height: 57px;
+  }
+  .bBlock.loop small {
+    padding-block: 3px;
+  }
+  .bArrows .bStep {
+    flex-direction: row;
+    gap: 8px;
+    min-height: 55px;
+  }
+  .bArrows .bStep svg {
+    width: 23px;
+    height: 23px;
+  }
+  .bArrows {
+    gap: 10px;
+  }
+  .bCompose .rDesc {
+    font-size: 14px;
+    line-height: 1.46;
+  }
+  .bTarget {
+    padding-top: 13px;
+  }
+  .bActions,
+  .bToolsRow {
+    gap: 9px;
+  }
+  .bTape {
+    margin-top: 10px;
+    margin-bottom: 0;
+  }
+  .bTape button {
+    gap: 5px;
+  }
+  .bToolsRow .rBtn {
+    min-height: 41px;
+  }
+  .bToolsRow .rBtn.rMain {
+    min-width: 92px;
+  }
+  .bExtras .rBtn.rLink {
+    min-height: 37px;
+  }
+  .bNote {
+    margin-top: 16px;
+  }
+  .bReport {
+    min-height: 42px;
+    font-size: 14px;
+  }
+  .bUnlocked {
+    display: flex;
+    gap: 8px;
+    grid-row: 4;
+  }
+  .bUnlocked button {
+    min-height: 44px !important;
+    font-size: 14px !important;
+    padding-inline: 10px;
+  }
+  .bUnlocked button:first-child {
+    flex: 1.5;
+  }
+  .bUnlocked button:last-child {
+    flex: 1;
+  }
+}
+@media (max-width: 620px) {
+  .bHead {
+    align-items: center;
+  }
+  #w4 .bHead h2 {
+    font-size: 19px;
+    text-wrap: pretty;
+  }
+  .bHead .rMeta {
+    font-size: 12px;
+    margin-bottom: 4px;
+  }
+  .bHead .rBtn svg {
+    display: none;
+  }
+  .bHead .rButtons {
+    flex: none;
+    gap: 5px;
+  }
+  .bWork {
+    gap: 9px;
+  }
+  .bCompose {
+    gap: 10px;
+  }
+  .bToolsRow {
+    padding: 8px;
+    gap: 5px;
+  }
+  .bToolsRow .rBtn {
+    min-height: 38px;
+    padding-inline: 8px;
+    min-width: 35px;
+    font-size: 13px;
+  }
+  .bToolsRow .rBtn.rMain {
+    min-width: 70px;
+  }
+  .bToolsRow .rIcon {
+    width: 37px;
+  }
+  .bToolsRow .cChoice {
+    padding-inline: 5px;
+  }
+  .bTape button {
+    height: 42px;
+    gap: 0;
+    flex-direction: column;
+    line-height: 1;
+    padding: 2px 1px;
+    justify-content: center;
+    border-radius: 9px;
+  }
+  .bTape button i {
+    font-size: 10px;
+  }
+  .bTape button svg {
+    height: 21px;
+    width: 20px;
+  }
+  .bReport {
+    font-size: 13px;
+    gap: 4px;
+  }
+  .bReport .rBtn.rLink {
+    font-size: 12px;
+    padding: 3px;
+  }
+  .bReport .rBtn svg {
+    display: none;
+  }
+  .bArrows .bStep {
+    font-size: 14px;
+    gap: 5px;
+    min-height: 50px;
+  }
+  .bExtras {
+    margin-top: -2px;
+  }
+  .bToolStack {
+    gap: 8px;
+  }
+  .bActions .rBtn {
+    min-height: 41px;
+  }
+  .bLevels {
+    gap: 7px;
+  }
+  .bOption {
+    min-height: 55px;
+    padding: 9px;
+    gap: 4px;
+  }
+  .bOption span {
+    display: block;
+    width: 100%;
+    padding-left: 20px;
+  }
+  .bOption b {
+    font-size: 14px;
+  }
+  .bPaste {
+    gap: 5px;
+  }
+  .bPaste .rBtn {
+    padding-inline: 11px;
+  }
+  .bFine {
+    gap: 3px;
+  }
+  .bFine button {
+    min-height: 34px;
+  }
+  .bFine button svg {
+    max-width: 70%;
+  }
+  .bFilmButtons {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6px;
+    margin: 9px 0;
+  }
+  .bFilmButtons .rBtn {
+    font-size: 13px;
+    padding-inline: 4px;
+  }
+  .bShow {
+    border-radius: 10px;
+  }
+  .bGenerating progress {
+    max-width: 45%;
+  }
+}
+@media (max-width: 375px) {
+  #w4 .bHead h2 {
+    font-size: 16px;
+  }
+  .bHead .rBtn {
+    padding: 7px 8px;
+    font-size: 12px;
+  }
+  .bToolsRow .rBtn {
+    min-width: 31px;
+    padding: 6px 7px;
+    gap: 4px;
+  }
+  .bToolsRow .rBtn.rMain {
+    min-width: 62px;
+  }
+  .bToolsRow .rIcon {
+    width: 33px;
+  }
+  .bToolsRow .rBtn:not(.rIcon, .rMain) svg {
+    display: none;
+  }
+  .bToolsRow .cChoice {
+    font-size: 12px !important;
+    padding-inline: 5px !important;
+  }
+  .bArrows .bStep svg {
+    width: 19px;
+    height: 19px;
+  }
+  .bTape {
+    gap: 3px;
+  }
+  .bOption b {
+    font-size: 13px;
+  }
+  .bOption {
+    padding: 6px;
+  }
+  .bCode {
+    padding: 8px;
+    min-height: 50px;
+    gap: 5px;
+  }
+  .bBlock {
+    padding: 6px;
+  }
+  .bBlock.loop span {
+    gap: 1px;
+  }
+  .bBlock.loop small {
+    font-size: 13px;
+  }
+  .bReport {
+    font-size: 12px;
+  }
+  .bUnlocked .rBtn svg,
+  .bPaste .rBtn svg {
+    display: none;
+  }
+  .bSketch .rBtn {
+    font-size: 12px !important;
+    padding-inline: 8px !important;
+  }
+  .bLoopOptions {
+    gap: 7px;
+  }
+  .bFilmButtons .rBtn svg {
+    display: none;
+  }
+}
+@media (max-height: 505px) and (min-width: 550px) {
+  .bWork {
+    grid-template-columns: minmax(0, 1.65fr) minmax(222px, 1fr);
+    gap: 11px;
+  }
+  .bHead .rMeta,
+  .bCompose .bTarget,
+  .bNote,
+  .bHead .rBtn svg {
+    display: none;
+  }
+  .bHead {
+    margin: 3px 0 7px;
+  }
+  #w4 .bHead h2 {
+    font-size: 18px;
+  }
+  .bToolsRow {
+    padding: 6px;
+    gap: 5px;
+  }
+  .bToolsRow .rBtn {
+    min-height: 35px;
+    padding: 6px 9px;
+    font-size: 13px;
+  }
+  .bToolsRow .rBtn.rMain {
+    min-width: 65px;
+  }
+  .bToolsRow .cChoice {
+    padding-inline: 6px;
+  }
+  .bCompose {
+    gap: 8px;
+  }
+  .bDeck {
+    padding: 12px;
+  }
+  .bArrows {
+    gap: 7px;
+  }
+  .bArrows .bStep {
+    min-height: 44px;
+    padding: 5px;
+    gap: 4px;
+    font-size: 13px;
+    flex-direction: row;
+  }
+  .bArrows .bStep svg {
+    width: 18px;
+  }
+  .bCode {
+    padding: 6px;
+    min-height: 45px;
+  }
+  .bCompose .rDesc,
+  .bCount {
+    font-size: 12px;
+  }
+  .bExtras .rBtn.rLink,
+  .bActions .rBtn {
+    font-size: 12px;
+    min-height: 34px;
+    padding: 5px;
+  }
+  .bTape button {
+    padding: 1px;
+    gap: 2px;
+  }
+  .bScreen {
+    border-radius: 13px;
+  }
+  .bBlock.loop small {
+    font-size: 12px;
+    padding: 4px;
+  }
+  .bBlock.loop span {
+    gap: 1px;
+  }
+  .bActions .rBtn.rIcon {
+    min-width: 32px;
+    width: 33px;
+  }
+  .bHead .rBtn {
+    font-size: 12px;
+    padding-inline: 9px;
+    min-height: 33px;
+  }
+  #w4 .bDeck h3 {
+    font-size: 15px;
+  }
+  .bShow {
+    width: min(92%, 99vh);
+  }
+}
+@media (max-height: 505px) and (max-width: 690px) {
+  .bToolsRow .rBtn:not(.rIcon, .rMain) svg {
+    display: none;
+  }
+  .bHead .rMeta {
+    display: none;
+  }
+  .bToolsRow .rIcon {
+    min-width: 30px;
+    width: 30px;
+  }
+}
+
+.bDesignPair .rBtn {
+  font-size: 14px;
+  padding-inline: 6px;
+  gap: 5px;
+}
+.bDesignPair [data-do='btune'] {
+  background: #2a3c5a;
+  border-color: #78d2e4a1;
+  color: #c8f2ff;
+}
+.bComposer {
+  display: grid;
+  gap: 13px;
+  grid-template-columns: minmax(0, 1fr);
+}
+.bComposer small {
+  color: #506371;
+}
+.bScoreTop,
+.bPiano {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+.bScoreTop {
+  justify-content: space-between;
+  font-size: 14px;
+  color: #312d5c;
+}
+.bRoll {
+  width: 100%;
+  border-radius: 16px;
+}
+.bPiano button {
+  position: relative;
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  height: 82px;
+  background: var(--key);
+  font-size: 21px;
+  font-weight: 730;
+  line-height: 1.2;
+  padding: 7px;
+  color: #22243b;
+  border: 0;
+  border-radius: 11px;
+  box-shadow:
+    inset 0 -5px 0 #0915402e,
+    0 3px 7px #0a113014;
+}
+.bPiano button small {
+  color: #22243b;
+  font-size: 12px;
+  font-weight: 590;
+}
+.bPiano button i {
+  width: 44%;
+  height: 4px;
+  background: #26174040;
+  border-radius: 3px;
+}
+.bPiano button:active,
+.bPiano button.hit {
+  transform: translateY(3px);
+  box-shadow: inset 0 0 0 3px #17163865;
+}
+#bTuneHint {
+  color: #313c65;
+  background: #efeffb;
+  padding: 11px 13px;
+  border-radius: 12px;
+  line-height: 1.55;
+}
+.bTonePanel .bScoreTools .rBtn {
+  font-size: 14px;
+  gap: 5px;
+  padding-inline: 7px;
+}
+@media (max-width: 420px) {
+  .bComposer {
+    gap: 10px;
+    font-size: 14px;
+  }
+  .bPiano {
+    gap: 5px;
+  }
+  .bPiano button {
+    font-size: 18px;
+    height: 74px;
+    padding: 4px;
+  }
+  .bTonePanel .bScoreTools .rBtn,
+  .bDesignPair .rBtn {
+    font-size: 13px;
+    padding-inline: 4px;
+  }
+  .bTonePanel .bScoreTools .rBtn .ic {
+    width: 15px;
+  }
+}

@@ -1,0 +1,679 @@
+.bird .work,
+.bird .cockpit {
+  align-items: start;
+}
+.bird .cockpit {
+  gap: 9px;
+  min-width: 0;
+}
+.bird #breakDock {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 9px 12px 9px 15px;
+  border-radius: 14px;
+  background: #e0f5ec;
+  color: #075542;
+  border: 1px solid #bde5db;
+}
+.bird #breakDock.offCourse {
+  background: #fff3da;
+  color: #6e4014;
+  border-color: #f5dab2;
+}
+.bird .breakRead {
+  display: flex;
+  gap: 4px 14px;
+  align-items: baseline;
+  flex-wrap: wrap;
+}
+.breakRead b {
+  font-size: 15px;
+}
+.breakRead span {
+  font-size: 14px;
+  line-height: 1.4;
+  font-variant-numeric: tabular-nums;
+}
+.bird #breakDock button {
+  background: #172f53;
+  color: #f4fbff;
+  border: none;
+  flex: none;
+}
+.bird #breakDock button:hover:enabled {
+  background: #315486;
+}
+.bird .updown button:enabled {
+  border-color: #10234a24;
+  background: #ffffffbb;
+}
+.bird .work[data-current-tab='edit'] #routeIntro,
+.bird .work[data-current-tab='test'] #routeIntro,
+.bird .work.inflight #routeIntro {
+  display: none;
+}
+.bird button[data-act='inspectFlight'] {
+  min-height: 38px;
+  font-size: 14px;
+}
+.bird .handle {
+  touch-action: none;
+  user-select: none;
+  cursor: grab;
+  color: #475568;
+  display: flex;
+  gap: 3px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  align-self: stretch;
+}
+.bird .runrow .number.handle {
+  height: auto;
+  line-height: 1.4;
+  min-width: 25px;
+  min-height: 37px;
+}
+.bird .lifting {
+  position: relative;
+  z-index: 3;
+  opacity: 0.88;
+  box-shadow: 0 5px 15px #1c30444a;
+  cursor: grabbing;
+}
+.bird .toHere {
+  outline: 3px dashed #458dcb;
+  outline-offset: -2px;
+}
+.bird .failures {
+  display: grid;
+  gap: 6px;
+  margin: 13px 0;
+}
+.bird .failures b {
+  font-size: 14px;
+}
+.bird #audit .failures button {
+  display: grid;
+  grid-template-columns: 48px minmax(0, 1fr) 76px 18px;
+  align-items: center;
+  width: 100%;
+  padding: 7px 10px;
+  margin: 0;
+  gap: 7px;
+  font-size: 13px;
+  border-radius: 10px;
+  min-height: 39px;
+}
+.bird .failures button i {
+  height: 10px;
+  background: #e5ebf2;
+  border-radius: 24px;
+}
+.bird .failures button em {
+  display: block;
+  height: 100%;
+  min-width: 3px;
+  border-radius: 24px;
+  background: #c86131;
+}
+.bird .failures button b {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+.bird #app .readBird {
+  margin: 3px 0 7px;
+}
+.bird #app .readBird li {
+  padding: 8px 10px;
+}
+.bird #app .readBird ol {
+  gap: 5px;
+}
+.bird #app .readBird li:first-child {
+  border-radius: 13px 13px 7px 7px;
+}
+.bird #app .readBird li:last-child {
+  border-radius: 7px 7px 13px 13px;
+}
+.bird .readBird li:after {
+  content: '';
+  display: inline-block;
+  flex: none;
+  width: 9px;
+  height: 9px;
+  border-radius: 2px;
+  background: #6375a5;
+}
+.bird #app .readBird li:first-child:after {
+  background: #72418f;
+}
+dialog.hangarSheet {
+  width: min(1180px, 96vw);
+  max-height: 96dvh;
+}
+.hangarSheet .dBody {
+  padding: 16px 19px;
+}
+.hangarSheet header {
+  padding: 9px 18px;
+}
+.hangarSheet footer {
+  padding: 10px 18px;
+}
+.hangarSheet header h2 {
+  font-size: 20px;
+}
+.hangar {
+  display: grid;
+  grid-template-columns: minmax(0, 1.72fr) minmax(346px, 1fr);
+  align-items: start;
+  gap: 19px;
+}
+.hangar .frameStage {
+  overflow: hidden;
+  position: relative;
+  background: #0d1c3a;
+  border-radius: 17px;
+}
+.hangar .frameShade {
+  position: absolute;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  top: 0;
+  right: 0;
+  gap: 9px;
+  background: #0a1434df;
+  padding: 9px 15px;
+  border-radius: 0 0 0 12px;
+  line-height: 1.55;
+  pointer-events: none;
+}
+.hangar .frameShade b {
+  font-size: 15px;
+  color: #fff;
+}
+.hangar .frameShade span {
+  font-size: 13px;
+  color: #9df6df;
+}
+.scrub,
+.scrub #playRows,
+.frameFacts,
+.repair,
+.repair .bump {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+.scrub {
+  justify-content: space-between;
+  margin: 12px 0;
+}
+.scrub #playRows {
+  flex: 1;
+  justify-content: end;
+  gap: 5px;
+}
+.scrub #playRows button {
+  min-width: 34px;
+  width: 45px;
+  min-height: 44px;
+  flex-shrink: 1;
+  font-size: 16px;
+  padding: 3px;
+}
+.scrub #playRows button[aria-pressed='true'] {
+  background: #123d54;
+  color: #aaf6e1;
+}
+.scrub button[data-act='slow'] {
+  color: #c3ffee;
+  background: #142746;
+  min-width: 122px;
+  flex: none;
+}
+.frameFacts {
+  border-radius: 14px;
+  border: 1px solid #d6e2ed;
+  background: #f0f4f7;
+  padding: 7px;
+  gap: 4px;
+  align-items: stretch;
+}
+.frameFacts > div {
+  flex: 1;
+  padding: 11px 3px;
+  border-radius: 9px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 6px;
+}
+.frameFacts > div:nth-child(2) {
+  color: #063b57;
+  background: white;
+  box-shadow: 0 2px 4px #18334317;
+}
+.frameFacts > div:nth-child(3) {
+  color: #076d5d;
+}
+.frameFacts b {
+  font-weight: 700;
+  font-size: clamp(15px, 1.38vw, 24px);
+  line-height: 1.35;
+}
+.frameFacts small {
+  font-size: 14px;
+  color: #3c536b;
+}
+.codeBench {
+  display: grid;
+  gap: 12px;
+  align-content: center;
+}
+.codeBench .between > b {
+  font-size: 18px;
+}
+.benchHint {
+  font-size: 14px;
+  margin: 0;
+  color: #526279;
+  line-height: 1.55;
+}
+#trialRules {
+  display: grid;
+  gap: 7px;
+}
+.repair {
+  background: #eff3fa;
+  border-radius: 13px;
+  padding: 9px;
+  gap: 10px;
+  border: 1px solid transparent;
+  min-width: 0;
+}
+.repair.ran {
+  background: #e9f4f2;
+}
+.repair.wasSkipped {
+  background: #fff0e4;
+  border: 1px dashed #d78a58;
+}
+.repair.consider {
+  box-shadow: inset 0 0 0 2px #255679;
+}
+.repair .handle {
+  width: 24px;
+  min-height: 38px;
+  border-radius: 8px;
+  background: #ffffff92;
+}
+.op {
+  flex: 1;
+  min-width: 0;
+  display: grid;
+  gap: 3px;
+  line-height: 1.42;
+}
+.op span,
+.op small {
+  font-size: 13px;
+}
+.op span {
+  color: #455670;
+  font-weight: 630;
+}
+.op b,
+.op select {
+  font-size: 15px;
+}
+.op select {
+  background: #ffffffe8;
+  color: #102840;
+  min-height: 33px;
+  width: 100%;
+  padding: 4px 10px;
+  min-width: 0;
+}
+.ran .op small {
+  color: #076256;
+  font-weight: 650;
+}
+.wasSkipped .op small {
+  color: #963914;
+  font-weight: 650;
+}
+.repair .bump {
+  gap: 4px;
+}
+.bump button.square {
+  min-width: 36px;
+  width: 36px;
+  min-height: 38px;
+}
+#whyNow {
+  background: #fff2e0;
+  color: #844408;
+  border-radius: 13px;
+  padding: 12px;
+  display: grid;
+  gap: 5px;
+  line-height: 1.5;
+}
+#whyNow b {
+  font-size: 15px;
+}
+#whyNow small {
+  font-size: 14px;
+}
+#whyNow.passed {
+  color: #085d48;
+  background: #dff4eb;
+}
+@media (max-width: 890px) {
+  .bird .work {
+    gap: 9px;
+  }
+  .bird .cockpit .flightFoot {
+    gap: 6px;
+  }
+  .bird #app .tabBox .tabs button {
+    font-size: 14px;
+    padding: 0 6px;
+  }
+  .bird #app .side {
+    gap: 10px;
+    padding: 11px;
+  }
+  .bird #app #flyView {
+    gap: 8px;
+  }
+  .bird #app .work.preflight #routeIntro,
+  .bird #app .work.preflight .beforeBird {
+    display: none;
+  }
+  .bird #app .work.preflight[data-current-tab='trace'] #flyView > div.between {
+    display: none;
+  }
+  .bird #app .work.preflight #flyView .readBird {
+    margin: 0;
+    gap: 7px;
+  }
+  .bird #app .readBird li {
+    padding: 6px 9px;
+  }
+  .bird #app .readBird label {
+    margin-top: 2px;
+  }
+  .bird .breakRead {
+    flex-direction: column;
+    gap: 1px;
+  }
+  .bird .breakRead b,
+  .bird .breakRead span {
+    font-size: 13px;
+  }
+  .bird #breakDock {
+    padding: 6px 8px;
+  }
+  .bird #breakDock button {
+    font-size: 13px;
+    padding: 5px 10px;
+    gap: 5px;
+  }
+  .bird .player {
+    padding: 10px;
+    gap: 8px;
+  }
+  .bird .player button {
+    min-width: calc(36px);
+  }
+  .bird #tape button small {
+    display: block;
+    font-size: 11px;
+  }
+  .bird #tape button {
+    flex-direction: column;
+    gap: 0;
+    min-height: 41px;
+  }
+  .bird #tape button .ic {
+    height: 16px;
+  }
+}
+@media (max-width: 890px) and (min-height: 571px), (max-width: 619px) {
+  .hangar {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 11px;
+  }
+  .hangarSheet .dBody {
+    padding: 10px;
+  }
+  .hangarSheet header,
+  .hangarSheet footer {
+    padding: 7px 11px;
+  }
+  .hangarSheet header h2 {
+    font-size: 17px;
+  }
+  .hangarSheet footer button {
+    font-size: 14px;
+    padding-inline: 10px;
+  }
+  .hangar .frameStage {
+    border-radius: 13px;
+  }
+  .hangar .frameShade {
+    gap: 6px;
+    padding: 5px 8px;
+  }
+  .hangar .frameShade span,
+  .hangar .frameShade b {
+    font-size: 12px;
+  }
+  .scrub {
+    margin: 7px 0;
+    gap: 7px;
+  }
+  .scrub button[data-act='slow'] {
+    min-width: 87px;
+    font-size: 13px;
+    padding: 5px;
+    gap: 3px;
+  }
+  .scrub #playRows {
+    gap: 3px;
+  }
+  .scrub #playRows button {
+    font-size: 14px;
+    min-width: 0;
+    min-height: 38px;
+    width: 38px;
+  }
+  .frameFacts {
+    padding: 4px;
+  }
+  .frameFacts > div {
+    padding: 7px 2px;
+    gap: 3px;
+  }
+  .frameFacts b {
+    font-size: 15px;
+  }
+  .frameFacts small {
+    font-size: 12px;
+  }
+  .codeBench {
+    gap: 7px;
+  }
+  .codeBench .between > b {
+    font-size: 16px;
+  }
+  .codeBench button.small {
+    font-size: 13px;
+    min-height: 32px;
+  }
+  .benchHint {
+    font-size: 13px;
+    line-height: 1.35;
+  }
+  .op span,
+  .op small {
+    font-size: 12px;
+  }
+  .op b,
+  .op select {
+    font-size: 14px;
+  }
+  .op select {
+    min-height: 31px;
+  }
+  .repair {
+    gap: 7px;
+    padding: 6px;
+  }
+  #whyNow {
+    gap: 0;
+    padding: 7px 10px;
+  }
+  #whyNow b,
+  #whyNow small {
+    font-size: 13px;
+  }
+}
+@media (max-width: 364px) {
+  #app .player .square {
+    width: 30px;
+    min-width: 30px;
+  }
+  .bird #breakDock button .ic {
+    display: none;
+  }
+  .hangarSheet footer button {
+    font-size: 13px;
+    padding-inline: 6px;
+  }
+  .bump button.square {
+    min-width: 30px;
+    width: 30px;
+  }
+  .op select {
+    font-size: 12px;
+    padding-inline: 4px;
+  }
+  .scrub button[data-act='slow'] {
+    min-width: 67px;
+  }
+  .scrub button[data-act='slow'] .ic {
+    display: none;
+  }
+}
+@media (min-width: 620px) and (max-height: 570px) {
+  .hangar {
+    grid-template-columns: minmax(0, 1fr) minmax(285px, 40%);
+    gap: 12px;
+  }
+  .hangarSheet .dBody {
+    padding: 8px;
+  }
+  .hangar .frameViewer {
+    position: sticky;
+    top: 0;
+  }
+  .hangar .frameStage {
+    max-width: 360px;
+    margin: auto;
+  }
+  .hangar .frameShade {
+    padding: 5px 7px;
+  }
+  .hangar .frameShade span,
+  .hangar .frameShade b {
+    font-size: 11px;
+  }
+  .codeBench {
+    gap: 6px;
+  }
+  .codeBench .benchHint {
+    display: none;
+  }
+  .scrub {
+    margin: 5px 0;
+  }
+  .scrub #playRows {
+    gap: 2px;
+  }
+  .scrub #playRows button {
+    min-width: 21px;
+    min-height: 32px;
+    font-size: 13px;
+  }
+  .scrub button[data-act='slow'] {
+    min-width: 66px;
+    font-size: 13px;
+    padding: 5px;
+    min-height: 33px;
+  }
+  .scrub button[data-act='slow'] .ic {
+    display: none;
+  }
+  .frameFacts {
+    padding: 2px;
+  }
+  .frameFacts > div {
+    padding: 4px;
+  }
+  .frameFacts small,
+  .op span,
+  .op small {
+    font-size: 12px;
+  }
+  .frameFacts b,
+  .op select {
+    font-size: 13px;
+  }
+  .op select {
+    padding-inline: 4px;
+  }
+  .repair {
+    padding: 5px;
+    gap: 5px;
+  }
+  .bump button.square {
+    min-width: 30px;
+    width: 30px;
+    min-height: 34px;
+  }
+  #whyNow b,
+  #whyNow small {
+    font-size: 13px;
+  }
+  .hangarSheet :is(header, footer) {
+    padding-block: 4px;
+  }
+  .hangarSheet :is(header, footer) button {
+    min-height: 35px;
+  }
+}
+@media (max-width: 364px) {
+  .bird #app .work.preflight #report span {
+    display: none;
+  }
+  .bird #app .work.preflight .flightFoot {
+    margin: 0;
+  }
+  .bird #app .work.preflight .readBird > b {
+    font-size: 14px;
+  }
+  .bird #app .work.preflight .readBird li {
+    padding: 6px;
+  }
+  .bird #app .cockpit {
+    gap: 7px;
+  }
+}

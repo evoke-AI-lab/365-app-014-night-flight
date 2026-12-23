@@ -1,0 +1,150 @@
+/* Offline teaching notes are shared by the stand-alone labs and week index. */
+dialog.notebook {
+  width: min(95vw, 704px);
+  border-radius: 22px;
+  color: #152730;
+}
+dialog.notebook .dBody,
+dialog.notebook .content {
+  padding: 0 26px 23px;
+  scrollbar-gutter: stable;
+}
+.research-tabs {
+  display: flex;
+  gap: 8px;
+  position: sticky;
+  z-index: 3;
+  top: 0;
+  padding: 12px 0 14px;
+  background: white;
+}
+.research-tabs button {
+  min-height: 40px;
+  padding: 0 19px;
+  background: #f2f4f4;
+  color: #385360;
+  font-size: 15px;
+  letter-spacing: 0;
+  border: 0;
+  border-radius: 12px;
+}
+.research-tabs button[aria-pressed='true'] {
+  background: #173744;
+  color: white;
+}
+.notebook .read-manual h3 {
+  font-size: 17px;
+  color: #163742;
+  font-weight: 700;
+}
+.notebook .read-manual p {
+  line-height: 1.75;
+  font-size: 16px;
+  color: #405763;
+  margin: 6px 0 18px;
+}
+.study-card {
+  display: grid;
+  gap: 18px;
+  text-align: left;
+  min-width: 0;
+}
+.study-card section {
+  display: block;
+  padding: 0;
+  max-width: 100%;
+  background: none;
+  border: 0;
+}
+.study-card section.rIntro {
+  background: linear-gradient(122deg, #e4f1eb, #f0f6ef);
+  border-radius: 16px;
+  padding: 21px 22px;
+}
+.study-card section.rIntro > span {
+  color: #016456;
+  font-size: 13px;
+  letter-spacing: 0.08em;
+  font-weight: 720;
+}
+.study-card .rIntro h3 {
+  font-size: clamp(21px, 3vw, 25px);
+  letter-spacing: -0.02em;
+  line-height: 1.4;
+  margin: 5px 0 8px;
+  color: #18383a;
+}
+.study-card section h4 {
+  color: #193a40;
+  font-weight: 740;
+  font-size: 18px;
+  margin: 1px 0 5px;
+}
+.study-card section p {
+  line-height: 1.77;
+  font-size: 16px;
+  color: #3c535e;
+  margin: 0;
+}
+.study-card aside {
+  background: #f6f3ed;
+  border-radius: 13px;
+  padding: 14px 15px;
+  color: #5f4f35;
+  font-size: 14px;
+  line-height: 1.65;
+}
+.study-card section a {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 32px;
+  align-items: center;
+  text-decoration: none;
+  border-bottom: 1px solid #d9e4e0;
+  border-radius: 0;
+  color: #0b6a62;
+  background: none;
+  padding: 11px 2px;
+  line-height: 1.45;
+}
+.study-card section a:hover {
+  background: #eff8f6;
+}
+.study-card section a b {
+  font-size: 13px;
+  font-weight: 590;
+  overflow-wrap: anywhere;
+  color: #566f74;
+}
+.study-card section a span {
+  font-size: 16px;
+  font-weight: 640;
+  grid-row: 2;
+}
+.study-card section i {
+  grid-area: 1/2/3/3;
+  justify-self: center;
+  font-size: 20px;
+  font-style: normal;
+}
+.study-card section small {
+  display: block;
+  font-size: 13px;
+  color: #627379;
+  line-height: 1.5;
+  margin-top: 13px;
+}
+@media (max-width: 620px) {
+  dialog.notebook .dBody,
+  dialog.notebook .content {
+    padding: 0 15px 15px;
+  }
+  .study-card section.rIntro {
+    padding: 16px;
+  }
+  .study-card section p {
+    font-size: 15px;
+  }
+  .research-tabs button {
+    flex: auto;
+  }
+}
