@@ -15,13 +15,18 @@ export function rng(seed = 812) {
 }
 export function studio(w, h, { opaque = false, shadows = false, aa = true, repaint } = {}) {
   const canvas = document.createElement('canvas')
-  const gl = canvas.getContext('webgl2', {
+  // DD365 keeps accelerated WebGL. Where it would be prohibitively slow the existing
+  // canvas view uses the same lesson model. No device data is collected or retained.
+  const pref = new URLSearchParams(location.search).get('render')
+  const gl = pref === 'light' ? null : canvas.getContext('webgl2', {
+    failIfMajorPerformanceCaveat: pref !== 'full',
     alpha: !opaque,
     antialias: aa,
     preserveDrawingBuffer: false,
     powerPreference: 'low-power',
     premultipliedAlpha: true,
   })
+  document.documentElement.dataset.dd365Graphics = gl ? 'full' : 'light'
   if (!gl) return null
   const renderer = new T.WebGLRenderer({ canvas, context: gl, alpha: !opaque, antialias: aa })
   // Three restores its internal state first. Repaint the same activity with the
