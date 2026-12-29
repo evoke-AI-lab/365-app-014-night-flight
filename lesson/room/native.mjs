@@ -1,6 +1,5 @@
 // Only selectors declared by the author can call the original application. No strings from URLs or files here.
-const keys = { w: 'w', a: 'act', d: 'do', b: 'book', k: 'key', f: 'file' }
-const selector = (op) => (keys[op[0]] && op[1] === ':' ? '[data-' + keys[op[0]] + '="' + op.slice(2) + '"]' : op)
+const selector = op => '[data-w="' + op + '"]'
 function target(op) {
   if (!op) return null
   return (
@@ -10,18 +9,11 @@ function target(op) {
   )
 }
 export function nativeFor(spec) {
-  const current = () =>
-    spec.alternate && document.querySelector(spec.alternate.when) ? { ...spec, ...spec.alternate } : spec
+  const current = () => spec
   async function fire(path) {
     if (!path) return false
     for (const part of path.split('>')) {
-      let el = target(part)
-      // The music editor changes views via an async dispatcher. Keep the user's activation
-      // through that short chain, without an arbitrary timeout or a second synthetic click.
-      for (let i = 0; !el && i < 8; i++) {
-        await Promise.resolve()
-        el = target(part)
-      }
+      const el = target(part)
       if (!el || el.disabled) return false
       el.click()
     }
@@ -35,11 +27,8 @@ export function nativeFor(spec) {
         (el.hasAttribute('aria-current') && el.getAttribute('aria-current') !== 'false') ||
         el.getAttribute('aria-pressed') === 'true' ||
         el.classList.contains('active')
-      const label =
-        route === 'd:home'
-          ? 'Wordbound'
-          : el.textContent.trim() || el.title || el.ariaLabel || el.getAttribute('aria-label')
-      return label ? [{ label, active, route, disabled: el.disabled, sound: route === 'd:sound' }] : []
+      const label = el.textContent.trim() || el.title || el.getAttribute('aria-label')
+      return label ? [{ label, active, route, disabled: el.disabled, sound: false }] : []
     })
   }
   return {

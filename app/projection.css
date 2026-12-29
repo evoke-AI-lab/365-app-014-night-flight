@@ -1,0 +1,4 @@
+/* A projector must not briefly show the signed-in name while the activity loads. */
+.shell .bar-user { visibility: hidden; }
+.shell:has(#activity .px-root:not(.lr-display)) .bar-user { visibility: visible; }
+.shell:has(#activity .lr-display) .bar-end { display: none; }
