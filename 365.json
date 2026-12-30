@@ -1,23 +1,22 @@
 {
   "slug": "night-flight",
   "name": {
-    "zh-HK": "夜航紙鳥",
-    "en": "Paper Bird at Night"
+    "zh-HK": "出卷研究所",
+    "en": "Paper Exchange"
   },
   "tagline": {
-    "zh-HK": "能把九步航線縮成一段迴圈，讓紙鳥奏出旋律嗎？",
-    "en": "Can a loop turn nine steps into a tune?"
+    "zh-HK": "你能寫出一道讓同學說出想法的好題目嗎？",
+    "en": "Can your question reveal how a classmate thinks?"
   },
   "description": {
-    "zh-HK": "編排指令，讓紙鳥飛越星圖。逐步檢查航線，為同學設計關卡，完成後匯出有旋律的飛行短片。",
-    "en": "Program and debug a musical flight, build a course for a friend, then export a short film of the flight."
+    "zh-HK": "自編小測，與同學交換作答。教師按準則評閱試卷，分開檢視出題質素、答題表現及需要重寫的題目。",
+    "en": "Write and exchange quizzes. Assess question design separately from attainment, and find which items need revision."
   },
   "audiences": [
     "teacher",
     "student"
   ],
   "subjects": [
-    "stem",
     "cross"
   ],
   "levels": [
@@ -30,6 +29,10 @@
   "author": "DD365",
   "screenshots": [
     "https://raw.githubusercontent.com/evoke-AI-lab/365-app-014-night-flight/main/catalogue/preview.webp"
+  ],
+  "languages": [
+    "zh",
+    "en"
   ],
   "icon": "https://raw.githubusercontent.com/evoke-AI-lab/365-app-014-night-flight/main/catalogue/icon.png"
 }
