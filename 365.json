@@ -34,5 +34,42 @@
     "zh",
     "en"
   ],
-  "icon": "https://raw.githubusercontent.com/evoke-AI-lab/365-app-014-night-flight/main/catalogue/icon.png"
+  "icon": "https://raw.githubusercontent.com/evoke-AI-lab/365-app-014-night-flight/main/catalogue/icon.png",
+  "guide": {
+    "search": {
+      "zh-HK": [
+        "擬題",
+        "試卷",
+        "同儕互評",
+        "評分準則",
+        "評估",
+        "題目分析",
+        "修訂"
+      ],
+      "en": [
+        "question design",
+        "quiz writing",
+        "peer assessment",
+        "marking criteria",
+        "item analysis",
+        "revision"
+      ]
+    },
+    "classroom": {
+      "zh-HK": "每組就同一個學習目標擬一道題，寫出參考答案和得分準則。用小組代號交換試卷，請作答組圈出一處需要思考或容易誤解的字眼。\n\n先比較兩份答案的推理，再獨立評估題目是否問得清楚。選一題修訂，解釋改動後可以收集到甚麼學習證據。",
+      "en": "Each group writes one question for a shared learning objective, a model response and a scoring rule. Exchange quizzes using group codes. Respondents identify a phrase that made them think or caused confusion.\n\nCompare reasoning in two answers, then assess the wording separately. Revise one item and explain what evidence of learning the revision should reveal."
+    },
+    "faq": [
+      {
+        "question": {
+          "zh-HK": "答錯的人多，是否代表題目設計得差？",
+          "en": "Does a high error rate mean the question was poorly written?"
+        },
+        "answer": {
+          "zh-HK": "把錯誤分類，看看是概念未掌握、資料不足，還是題意有兩種理解。先請另一組按原題解說做法，再決定應修改題目還是補教概念。",
+          "en": "Group the errors by misconception, missing information or ambiguous wording. Ask another team to explain the original item before deciding whether to revise it or revisit the concept."
+        }
+      }
+    ]
+  }
 }
